@@ -10,8 +10,8 @@ def create_app() -> FastAPI:
         title="duty-dispute-tracker",
         version="0.1.0",
         description=(
-            "Case-management service for importers disputing a "
-            "customs duty assessment."
+            "Case-management service for importers disputing an "
+            "import duty assessment."
         ),
     )
     app.include_router(disputes_router)

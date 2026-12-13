@@ -1,7 +1,7 @@
 # duty-dispute-tracker
 
-A case-management service for importers disputing a customs duty assessment.
-Tracks the full lifecycle of a customs duty dispute — from the moment an
+A case-management service for importers disputing an import duty assessment.
+Tracks the full lifecycle of an import duty dispute — from the moment an
 importer files grounds of challenge, through officer review and scheduled
 hearings, up to a binding decision and any subsequent appeal.
 
@@ -106,4 +106,4 @@ python examples/sample_dispute.py
 
 The repository is intentionally small and self-contained. It is a portfolio
 piece showing domain modelling, state-machine enforcement, and clean FastAPI
-wiring rather than a production customs system.
+wiring rather than a production system.

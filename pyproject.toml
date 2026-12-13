@@ -5,12 +5,12 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "duty-dispute-tracker"
 version = "0.1.0"
-description = "Case-management service for importers disputing a customs duty assessment."
+description = "Case-management service for importers disputing an import duty assessment."
 readme = "README.md"
 requires-python = ">=3.11"
 authors = [{ name = "Shahin Hasanov" }]
 license = { text = "MIT" }
-keywords = ["customs", "duty", "dispute", "fastapi", "portfolio"]
+keywords = ["trade", "duty", "dispute", "fastapi", "portfolio"]
 classifiers = [
     "Programming Language :: Python :: 3.11",
     "Framework :: FastAPI",
